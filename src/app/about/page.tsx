@@ -11,7 +11,7 @@ export default function AboutPage() {
   return (
     <div className="container">
       <header className="grid page-head">
-        <h1 className="display page-head__title">About Bagum.</h1>
+        <h1 className="display page-head__title">About Hekbros.</h1>
       </header>
 
       <ImageSlot name="about" alt="Rows of tea bushes on a misty hillside" label="About image" ratio="hero" sizes="100vw" className="about__image" />
@@ -19,7 +19,7 @@ export default function AboutPage() {
       <div className="grid about">
         <div className="prose about__body">
           <p>
-            Bagum sells ceremonial grade matcha. It comes in two sizes, a 30 g tin and a 100 g tin, both sealed in
+            Hekbros sells ceremonial grade matcha. It comes in two sizes, a 30 g tin and a 100 g tin, both sealed in
             silver.
           </p>
           <p>

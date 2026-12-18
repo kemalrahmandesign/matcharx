@@ -1,12 +1,12 @@
 // Brand-level settings. Changing the name here updates the header, footer
 // wordmark, page titles and checkout.
 export const site = {
-  name: "BAGUM", // wordmark in the header and footer
-  fullName: "Bagum Matcha", // page titles and search results
+  name: "HEKBROS", // wordmark in the header and footer
+  fullName: "Hekbros Matcha", // page titles and search results
   tagline: "Matcha, nothing else.",
   description:
     "Ceremonial grade matcha in a silver tin. Nothing added.",
-  email: "hello@bagum.com", // TODO: real inbox
+  email: "hello@hekbros.com", // TODO: real inbox
   // Footer icons show only for accounts that have a URL.
   social: { instagram: "", tiktok: "" }, // TODO: add profile URLs
   currency: "USD",

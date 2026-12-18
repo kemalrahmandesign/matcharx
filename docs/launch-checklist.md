@@ -1,10 +1,10 @@
 # Launch checklist
 
-Things to research and decide before Bagum starts selling. Tick them off as they're settled.
+Things to research and decide before Hekbros starts selling. Tick them off as they're settled.
 
 ## Name
 
-- [ ] Decide on a new name (working name: Bagum)
+- [x] Decide on a name: **Hekbros Matcha**
 - [ ] Check the domain, Instagram and TikTok handles are free
 - [ ] Check for existing trademarks on the name
 
@@ -18,7 +18,7 @@ Things to research and decide before Bagum starts selling. Tick them off as they
 - [ ] Import costs: a customs broker, a customs bond for larger shipments, and duties/tariffs on Chinese goods (the $800 duty-free exemption no longer applies); get current rates from the broker
 - [ ] California Prop 65 lead warnings: only required once the business has 10 or more employees
 
-The list for Dad in China lives in the Claude doc "Bagum: What to Get in China".
+The list for Dad in China lives in a Claude doc: https://claude.ai/artifact/P7LUrzPHhnvQguXP93EMLJ
 
 ## Ask the supplier in China
 
@@ -36,7 +36,7 @@ The list for Dad in China lives in the Claude doc "Bagum: What to Get in China".
 
 ## Label and packaging
 
-- [ ] Required on the tin: the name ("Matcha" or "Matcha green tea powder"), net weight in grams and ounces (e.g. "Net Wt. 30 g (1.06 oz)"), and "Distributed by Bagum" with city, state and ZIP
+- [ ] Required on the tin: the name ("Matcha" or "Matcha green tea powder"), net weight in grams and ounces (e.g. "Net Wt. 30 g (1.06 oz)"), and "Distributed by Hekbros" with city, state and ZIP
 - [ ] Country of origin: US Customs generally requires "Product of China" on imported food, including when it's repacked here. It can be small, on the back or bottom. Confirm with the customs broker.
 - [ ] Ingredient list: single-ingredient foods generally don't need one, but "Ingredients: matcha green tea" is harmless to include
 - [ ] Nutrition facts: required unless exempt. The low-volume exemption covers businesses with under 100 full-time employees selling under 100,000 units a year, with a yearly notice filed with FDA. Any health or nutrient claim ("rich in antioxidants" etc.) on the label, site or ads loses the exemption.

@@ -8,7 +8,7 @@ export default function Home() {
   return (
     <>
       <section className="hero">
-        <ImageSlot name="hero" alt="Bagum ceremonial grade matcha" label="Hero image" ratio="hero" sizes="100vw" priority />
+        <ImageSlot name="hero" alt="Hekbros ceremonial grade matcha" label="Hero image" ratio="hero" sizes="100vw" priority />
         <div className="hero__copy">
           <h1 className="hero__title">Ceremonial grade matcha.</h1>
           <Link href="/shop?category=matcha" className="button">
